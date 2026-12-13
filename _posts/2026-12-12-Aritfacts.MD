@@ -66,7 +66,7 @@ These enhancements demonstrate my ability to select appropriate data structures,
 
 [View Enhancment Source Code on GitHub](https://github.com/Code-RX/Rescue-Pet-Manager/tree/main)
 
-![Rescue Pet Manager dashboard in a browser, showing animal shelter filters, charts, database connection status, cache statistics, TTL expiration details, and a database-versus-cache data source indicator](assets/lib/img/pet_rescue_dashboard.png){: .shadow}
+![Rescue Pet Manager dashboard in a browser, showing animal shelter filters, charts, database connection status, cache statistics, TTL expiration details, and a database-versus-cache data source indicator](lib/img/pet_rescue_dashboard.png){: .shadow}
 
 ---
 
@@ -106,25 +106,25 @@ These enhancements demonstrate my understanding of database interaction, data in
 
 [View Enhancment Source Code on GitHub](https://github.com/Code-RX/Rescue-Pet-Manager/blob/main/CRUD_Python_Module.py)
 
-![A code editor view of CRUD_Python_Module.py, showing a Python class outline with Create, Read, Update, and Delete methods and MongoDB operations](assets/lib/img/crud.png){: .shadow .left .dark}
+![A code editor view of CRUD_Python_Module.py, showing a Python class outline with Create, Read, Update, and Delete methods and MongoDB operations](lib/img/crud.png){: .shadow .left .dark}
 
-![A code editor view of CRUD_Python_Module.py, showing a Python class outline with Create, Read, Update, and Delete methods and MongoDB operations](assets/lib/img/crud_light.png){: .shadow .left .light}
+![A code editor view of CRUD_Python_Module.py, showing a Python class outline with Create, Read, Update, and Delete methods and MongoDB operations](lib/img/crud_light.png){: .shadow .left .light}
 
-![A code editor view of a dotenv configuration file showing the MONGODB_URI variable and MongoDB credential values used by CRUD_Python_Module.py](assets/lib/img/dotenv.png){: .shadow .left .dark}
+![A code editor view of a dotenv configuration file showing the MONGODB_URI variable and MongoDB credential values used by CRUD_Python_Module.py](lib/img/dotenv.png){: .shadow .left .dark}
 
-![A code editor view of a dotenv configuration file showing the MONGODB_URI variable and MongoDB credential values used by CRUD_Python_Module.py](assets/lib/img/dotenv_light.png){: .shadow .left .light}
+![A code editor view of a dotenv configuration file showing the MONGODB_URI variable and MongoDB credential values used by CRUD_Python_Module.py](lib/img/dotenv_light.png){: .shadow .left .light}
 
-![A code editor view of CRUD_Python_Module.py showing the _sanitize_document and _sanitize_query methods that validate input types and reject unsafe top-level keys beginning with a dollar sign](assets/lib/img/sanitization.png){: .shadow .left .dark}
+![A code editor view of CRUD_Python_Module.py showing the _sanitize_document and _sanitize_query methods that validate input types and reject unsafe top-level keys beginning with a dollar sign](lib/img/sanitization.png){: .shadow .left .dark}
 
-![A code editor view of CRUD_Python_Module.py showing the _sanitize_document and _sanitize_query methods that validate input types and reject unsafe top-level keys beginning with a dollar sign](assets/lib/img/sanitization_light.png){: .shadow .left .light}
+![A code editor view of CRUD_Python_Module.py showing the _sanitize_document and _sanitize_query methods that validate input types and reject unsafe top-level keys beginning with a dollar sign](lib/img/sanitization_light.png){: .shadow .left .light}
 
-![A code editor view of CRUD_Python_Module.py showing the Update method with query and update sanitization, a many parameter, optional upsert support, and an affected-document count](assets/lib/img/update.png){: .shadow .left .dark}
+![A code editor view of CRUD_Python_Module.py showing the Update method with query and update sanitization, a many parameter, optional upsert support, and an affected-document count](lib/img/update.png){: .shadow .left .dark}
 
-![A code editor view of CRUD_Python_Module.py showing the Update method with query and update sanitization, a many parameter, optional upsert support, and an affected-document count](assets/lib/img/update_light.png){: .shadow .left .light}
+![A code editor view of CRUD_Python_Module.py showing the Update method with query and update sanitization, a many parameter, optional upsert support, and an affected-document count](lib/img/update_light.png){: .shadow .left .light}
 
-![A code editor view of CRUD_Python_Module.py showing the Delete method with query sanitization, a many parameter, and an affected-document count](assets/lib/img/delete.png){: .shadow .left .dark}
+![A code editor view of CRUD_Python_Module.py showing the Delete method with query sanitization, a many parameter, and an affected-document count](lib/img/delete.png){: .shadow .left .dark}
 
-![A code editor view of CRUD_Python_Module.py showing the Delete method with query sanitization, a many parameter, and an affected-document count](assets/lib/img/delete_light.png){: .shadow .left .light}
+![A code editor view of CRUD_Python_Module.py showing the Delete method with query sanitization, a many parameter, and an affected-document count](lib/img/delete_light.png){: .shadow .left .light}
 
 <div style="clear: both;"></div>
 ---
